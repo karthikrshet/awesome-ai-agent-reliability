@@ -109,6 +109,7 @@ See every LLM call, tool call and cost in production.
 - [tracegraph-ai](https://github.com/karthikrshet/tracegraph-ai) - Builds a Neo4j evidence graph from traces, logs and test results to explain failures.
 - [RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) - SDK for agent observability, tracing and evaluation.
 - [traccia-py](https://github.com/traccia-ai/traccia-py) - OpenTelemetry SDK that blocks bad tool calls with spend caps and loop limits.
+- [neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) - Links a model call's OpenTelemetry trace to its NeoMundi measurement by recording the API request ID on a span in the same trace.
 
 **[Back to top](#contents)**
 
