@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**73 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -162,7 +162,6 @@ Get valid, typed output from models every time.
 - [outlines](https://github.com/dottxt-ai/outlines) - Guaranteed structured generation with constrained decoding.
 - [guidance](https://github.com/guidance-ai/guidance) - Language for constraining and controlling model output.
 - [baml](https://github.com/BoundaryML/baml) - Programming language for typed LLM functions and agents.
-- [llm-structured-output-benchmarks](https://github.com/stephenleo/llm-structured-output-benchmarks) - Benchmarks for structured output frameworks.
 
 **[Back to top](#contents)**
 

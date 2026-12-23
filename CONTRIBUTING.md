@@ -17,7 +17,7 @@ Thanks for helping make this list better. Every good addition helps someone ship
 
 ## What gets accepted
 
-- Open source, publicly available, and actively maintained (a commit in the last 12 months).
+- Open source, publicly available, and actively maintained (a commit in the last 24 months; specs, checklists and benchmarks are exempt).
 - Clearly relevant to this list's topic.
 - Has a README that explains what it does and how to install it.
 
