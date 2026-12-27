@@ -6,7 +6,7 @@
 
 A demo agent works once. A production agent has to survive retries, timeouts, flaky tools and model changes without double-charging a customer or silently drifting. This list covers the open-source projects that make that possible, from durable execution engines to eval frameworks and tracing.
 
-**73 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -90,6 +90,7 @@ Shared tasks for comparing agents and models.
 - [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) - Evaluates memory in agents over multi-turn interactions.
 - [ParseBench](https://github.com/run-llama/ParseBench) - Document parsing benchmark for AI agents.
 - [meta-agents-research-environments](https://github.com/facebookresearch/meta-agents-research-environments) - Meta's platform for evaluating agents in dynamic, realistic scenarios.
+- [AIGov Core runtime enforcement benchmark](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark) - Reproducible scripted agent-tool trials comparing authorization, signed execution and independently observed effects.
 
 **[Back to top](#contents)**
 
