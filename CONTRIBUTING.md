@@ -4,16 +4,17 @@ Thanks for helping make this list better. Every good addition helps someone ship
 
 ## Adding a project
 
-1. Search the README first to make sure the project is not already listed.
-2. Add one line in the section that fits best, using this format:
+1. Star this repository, then open your pull request. Pull requests are merged only after the star.
+2. Search the README to make sure the project is not already listed.
+3. Add one line in the section that fits best, using this format:
 
    ```
    - [repo-name](https://github.com/owner/repo-name) - One sentence on what it does, ending with a period.
    ```
 
-3. Keep the description short and factual. No marketing words like "best" or "revolutionary".
-4. One project per pull request, so reviews stay quick.
-5. Use the pull request title `Add repo-name`.
+4. Keep the description short and factual. No marketing words like "best" or "revolutionary".
+5. One project per pull request, so reviews stay quick.
+6. Use the pull request title `Add repo-name`.
 
 ## What gets accepted
 

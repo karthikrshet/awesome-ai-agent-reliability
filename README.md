@@ -184,7 +184,7 @@ Other curated lists from the same maintainer:
 
 ## Contributing
 
-Know a project that belongs here? Pull requests are welcome. Read the [contributing guide](CONTRIBUTING.md) first, then add one line in the right section.
+Know a project that belongs here? Pull requests are welcome. Star this repository first, read the [contributing guide](CONTRIBUTING.md), then add one line in the right section.
 
 Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-ai-agent-reliability/issues/new/choose).
 
