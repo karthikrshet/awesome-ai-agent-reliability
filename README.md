@@ -191,6 +191,14 @@ Other curated lists from the same maintainer:
 
 Know a project that belongs here? Pull requests are welcome. Star this repository first, read the [contributing guide](CONTRIBUTING.md), then add one line in the right section.
 
+**The rules in short**
+
+- Open source, maintained, and the install steps work.
+- The line is true, and it says if an account, a payment or a hosted service is needed.
+- Safe: no malware, no hidden instructions and no secret data collection.
+- Say if the project is yours.
+- No spam, no fake stars and no paid places. The [GitHub rules](CONTRIBUTING.md#github-rules) apply to everyone.
+
 Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-ai-agent-reliability/issues/new/choose).
 
 ## License
