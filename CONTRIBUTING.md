@@ -4,7 +4,7 @@ Thanks for helping make this list better. Please read the rules before you open 
 
 ## Add a project in the browser
 
-1. Star this repository.
+1. Star this repository, and please follow the author, [karthikrshet](https://github.com/karthikrshet).
 2. [Open README.md for editing](https://github.com/karthikrshet/awesome-ai-agent-reliability/edit/main/README.md). GitHub makes a copy of this repository for you.
 3. Add one line at the end of the section that fits best:
 
@@ -32,7 +32,7 @@ Open the link that `git push` prints to create the pull request.
 
 ## Rules for a pull request
 
-1. **Star this repository first.** Pull requests are merged only after the star. The star does not decide if a project is good enough: every one is reviewed by the same rules.
+1. **Star this repository first.** Pull requests are merged only after the star. The star does not decide if a project is good enough: every one is reviewed by the same rules. Please also follow the author, [karthikrshet](https://github.com/karthikrshet), to see new lists and updates. That is a request, not a condition.
 2. **Search first.** Look for the project in the README and in the open pull requests.
 3. **One project per pull request,** with the title `Add repo-name`. Do not change other entries in it.
 4. **Say if it is yours,** or if you work for it. That is welcome, but it must be open.

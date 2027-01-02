@@ -189,7 +189,7 @@ Other curated lists from the same maintainer:
 
 ## Contributing
 
-Know a project that belongs here? Pull requests are welcome. Star this repository first, read the [contributing guide](CONTRIBUTING.md), then add one line in the right section.
+Know a project that belongs here? Pull requests are welcome. Star this repository first, read the [contributing guide](CONTRIBUTING.md), then add one line in the right section. Please also follow the author, [karthikrshet](https://github.com/karthikrshet), to see new lists and updates.
 
 **The rules in short**
 

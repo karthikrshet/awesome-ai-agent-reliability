@@ -6,6 +6,7 @@
 ## Checklist
 
 - [ ] I have starred this repository.
+- [ ] Optional: I follow the author, [karthikrshet](https://github.com/karthikrshet).
 - [ ] I read the rules in the contributing guide.
 - [ ] I searched the list and the open pull requests, and it is not there yet.
 - [ ] I added one line in the format `- [name](link) - Description.`, and nothing else.
